@@ -69,6 +69,11 @@ export default function Footer() {
                 References
               </Link>
             </li>
+            <li>
+              <Link href="/blog" className="hover:text-accent">
+                Blog
+              </Link>
+            </li>
           </ul>
         </div>
 
